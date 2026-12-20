@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "240300379485",
+    "project_id": "animekuu-26",
+    "storage_bucket": "animekuu-26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240300379485:android:c08dc5fcd2ff4a0088acb4",
+        "android_client_info": {
+          "package_name": "com.example.anime_kuu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW3Pkya1UA4-nELjcKoho-AexQL93VhSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
